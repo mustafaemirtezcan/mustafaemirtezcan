@@ -8,13 +8,13 @@
 </p>
 
 
-## 👨‍💻 About Me
+## About Me
 
 I am a 4th-year student in the Computer Engineering Department at Hacettepe University (Current GPA: 3.31) and a Part-Time Software Engineer at Turkcell Technology. I entered university ranked 2,948th among 3.5 million candidates in the National University Entrance Exam (YKS), placing in the top 0.08%. I am interested in software development and artificial intelligence. I have been taking some courses and working in this field since high school. I enjoy learning, improving myself, and working on projects with a team spirit.
 
 
 
-## 💪🤖 Programming Skills
+##  Programming Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/>
@@ -32,12 +32,12 @@ I am a 4th-year student in the Computer Engineering Department at Hacettepe Univ
   <img src="https://img.shields.io/badge/ros2-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white"/>
   <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
   <img src="https://img.shields.io/badge/YOLOv11-00FFFF?style=for-the-badge&logo=ultralytics&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NVIDIA%20Isaac%20Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 </p>
 
-## 💼 Experiences
+##  Experiences
+
+- **Candidate Engineer, ASELSAN**
 - **Part-Time Software Engineer, Turkcell Technology August 2026 - Present**
 - **AI Engineer Intern, Baykar Technology June 2026 - August 2026**
 - **AI Engineer Intern, Intertech Technology August 2025 - September 2025**
@@ -48,7 +48,7 @@ I am a 4th-year student in the Computer Engineering Department at Hacettepe Univ
 - **Student, DENEYAP Technology Workshops 2020 - 2023**
 
 
-## 🏆 Achievements & Certificates
+##  Achievements & Certificates
 - **3rd Place, NEOVA Ideathon 2026**
 - **NASA Space Apps Challenge, Galactic Problem Solver Certificate**
 - **Teknofest International UAV Competition, IEEE Hacettepe UAV Team**
@@ -57,7 +57,7 @@ I am a 4th-year student in the Computer Engineering Department at Hacettepe Univ
 - **PCAP: Certified Associate in Python Programming, Cisco Networking Academy**
 
 
-## 🌐Contact
+## Contact
 <p align="center">
   <a href="https://www.linkedin.com/in/mustafaemirtezcan" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>

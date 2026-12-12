@@ -30,7 +30,7 @@ I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Compute
   <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Model%20Context%20Protocol%20(MCP)-24292F?style=for-the-badge" alt="Model Context Protocol"/>
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol%20-24292F?style=for-the-badge" alt="Model Context Protocol"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/ROS%202-0A0FF9?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>

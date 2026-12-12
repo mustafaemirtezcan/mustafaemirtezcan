@@ -11,7 +11,7 @@
 </p>
 
 ## About Me
-I’m a **Candidate Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.
+I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.
 
 I ranked **2,948th out of 3.5 million candidates** in Türkiye’s National University Entrance Exam (YKS), placing in the **top 0.08%**.
 
@@ -43,7 +43,7 @@ I’ve been studying and working on software development and artificial intellig
 
 ## Professional Experience
 
-- **Candidate Engineer, ASELSAN** (December 2026 – Present)
+- **Candidate Software Test Engineer, ASELSAN** (December 2026 – Present)
 - **Part-Time Software Engineer, Turkcell Technology** (August 2026 – November 2026)
 - **AI Engineer Intern, Baykar Technology** (June 2026 – August 2026)
 - **AI Engineer Intern, Intertech Technology** (August 2025 – September 2025)

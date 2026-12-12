@@ -11,11 +11,7 @@
 </p>
 
 ## About Me
-I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.
-
-I ranked **2,948th out of 3.5 million candidates** in Türkiye’s National University Entrance Exam (YKS), placing in the **top 0.08%**.
-
-I’ve been studying and working on software development and artificial intelligence since high school. I enjoy learning new skills and collaborating on projects.
+I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**. I ranked **2,948th out of 3.5 million candidates** in Türkiye’s National University Entrance Exam (YKS), placing in the **top 0.08%**. I’ve been studying and working on software development and artificial intelligence since high school. I enjoy learning new skills and collaborating on projects.
 
 ## Programming Skills
 

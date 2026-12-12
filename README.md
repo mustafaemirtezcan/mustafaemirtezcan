@@ -1,4 +1,4 @@
-## 👋 Hi! I'm Mustafa Emir
+# Mustafa Emir Tezcan
 
 ## About Me
 

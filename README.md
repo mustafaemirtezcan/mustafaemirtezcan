@@ -1,5 +1,3 @@
-## About Me
-
 <p align="center">
   <a href="https://www.linkedin.com/in/mustafaemirtezcan">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -12,6 +10,7 @@
   </a>
 </p>
 
+## About Me
 I’m a **Candidate Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.
 
 I ranked **2,948th out of 3.5 million candidates** in Türkiye’s National University Entrance Exam (YKS), placing in the **top 0.08%**.

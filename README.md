@@ -1,5 +1,17 @@
 ## About Me
 
+<p>
+  <a href="https://www.linkedin.com/in/mustafaemirtezcan">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mustafaemrtezcan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/mustafaemirtezcan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
 I’m a **Candidate Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.
 
 I ranked **2,948th out of 3.5 million candidates** in Türkiye’s National University Entrance Exam (YKS), placing in the **top 0.08%**.

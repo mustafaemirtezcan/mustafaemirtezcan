@@ -56,7 +56,7 @@ I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Compute
 
 - **3rd Place, NEOVA Ideathon 2026**
 - **NASA Space Apps Challenge, Galactic Problem Solver Certificate**
-- **Teknofest International UAV Competition, IEEE Hacettepe UAV Team**
+- **Teknofest International UAV Competition**
 - **TÜBİTAK 2204-A Research Projects Competition, Mathematics - STEAM Theme**
 - **PCAP: Certified Associate in Python Programming, Cisco Networking Academy**
 - **Savunma Sanayii 401 Certificate**

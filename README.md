@@ -1,5 +1,3 @@
-# Mustafa Emir Tezcan
-
 ## About Me
 
 I’m a **Candidate Engineer at ASELSAN** and a **4th-year Computer Engineering student at Hacettepe University** with a **3.31 GPA**.

@@ -40,9 +40,9 @@ I’m a **Candidate Software Test Engineer at ASELSAN** and a **4th-year Compute
 ## Professional Experience
 
 - **Candidate Software Test Engineer, ASELSAN** (December 2026 – Present)
-- **Part-Time Software Engineer, Turkcell Technology** (August 2026 – November 2026)
+- **Part Time Software Engineer, Turkcell Technology** (August 2026 – November 2026)
 - **AI Engineer Intern, Baykar Technology** (June 2026 – August 2026)
-- **AI Engineer Intern, Intertech Technology** (August 2025 – September 2025)
+- **AI Software Engineer Intern, Intertech Technology** (August 2025 – September 2025)
 - **Software Engineer Intern, Turkcell Technology** (July 2025 – August 2025)
 
 ## Activities & Community Involvement
